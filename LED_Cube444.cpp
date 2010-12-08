@@ -1,14 +1,20 @@
-/** mbeduino demo code (with 4x4x4 LED Cube shield)
+/** LED Cube 4x4x4 control library
  *
- *      This is a simple demo code of mbeduino + 4x4x4 LED Cube shield
+ *  @class   LED_Cube444
+ *  @author  Tedd OKANO
+ *  @version 0.51(08-Dec-2010)
+ *   
+ *      This is a library for a demo code of mbeduino + 4x4x4 LED Cube shield
  * 
  *      mbeduino              = http://mbed.org/users/okini3939/notebook/mbeduino/  (Japanese)
  *      4x4x4 LED Cube shield = http://www.galileo-7.com/?pid=20015630  (Japanese)
  *
  *      Released under the MIT License: http://mbed.org/license/mit
  *
- *      revision 0.5  14-Oct-2010   1st release
+ *      revision 0.5   14-Oct-2010   1st release
+ *      revision 0.51  08-Dec-2010   Document reformatted
  */
+
 
 #include "LED_Cube444.h"
 
